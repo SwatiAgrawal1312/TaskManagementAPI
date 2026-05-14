@@ -1,0 +1,3434 @@
+    {
+	"info": {
+		"_postman_id": "95de869a-92f0-4913-b1e9-c40c5573ed08",
+		"name": "plumber-connect",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "34388516"
+	},
+	"item": [
+    {
+			"name": "usertype",
+			"item": [
+				{
+					"name": "Get usertype",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/usertype",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/usertype"
+							]
+						},
+						"description": "Get all usertype"
+					},
+					"response": []
+				},
+				{
+					"name": "Create usertype",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/usertype",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/usertype"
+							]
+						},
+						"description": "Create a new usertype"
+					},
+					"response": []
+				},
+				{
+					"name": "Update usertype",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/usertype/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/usertype/update",
+								":id"
+							]
+						},
+						"description": "Update an existing usertype"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete usertype",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/usertype/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/usertype",
+								":id"
+							]
+						},
+						"description": "Delete a usertype"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id usertype",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/usertype/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/usertype",
+								":id"
+							]
+						},
+						"description": "Get usertype ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "roles",
+			"item": [
+				{
+					"name": "Get roles",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/roles",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/roles"
+							]
+						},
+						"description": "Get all roles"
+					},
+					"response": []
+				},
+				{
+					"name": "Create roles",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/roles",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/roles"
+							]
+						},
+						"description": "Create a new roles"
+					},
+					"response": []
+				},
+				{
+					"name": "Update roles",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/roles/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/roles/update",
+								":id"
+							]
+						},
+						"description": "Update an existing roles"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete roles",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/roles/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/roles",
+								":id"
+							]
+						},
+						"description": "Delete a roles"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id roles",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/roles/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/roles",
+								":id"
+							]
+						},
+						"description": "Get roles ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "user",
+			"item": [
+				{
+					"name": "Get user",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/user",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/user"
+							]
+						},
+						"description": "Get all user"
+					},
+					"response": []
+				},
+				{
+					"name": "Create user",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/user",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/user"
+							]
+						},
+						"description": "Create a new user"
+					},
+					"response": []
+				},
+				{
+					"name": "Update user",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/user/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/user/update",
+								":id"
+							]
+						},
+						"description": "Update an existing user"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete user",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/user/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/user",
+								":id"
+							]
+						},
+						"description": "Delete a user"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id user",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/user/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/user",
+								":id"
+							]
+						},
+						"description": "Get user ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "userrolemapper",
+			"item": [
+				{
+					"name": "Get userrolemapper",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/userrolemapper",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/userrolemapper"
+							]
+						},
+						"description": "Get all userrolemapper"
+					},
+					"response": []
+				},
+				{
+					"name": "Create userrolemapper",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/userrolemapper",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/userrolemapper"
+							]
+						},
+						"description": "Create a new userrolemapper"
+					},
+					"response": []
+				},
+				{
+					"name": "Update userrolemapper",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/userrolemapper/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/userrolemapper/update",
+								":id"
+							]
+						},
+						"description": "Update an existing userrolemapper"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete userrolemapper",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/userrolemapper/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/userrolemapper",
+								":id"
+							]
+						},
+						"description": "Delete a userrolemapper"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id userrolemapper",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/userrolemapper/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/userrolemapper",
+								":id"
+							]
+						},
+						"description": "Get userrolemapper ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "features",
+			"item": [
+				{
+					"name": "Get features",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/features",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/features"
+							]
+						},
+						"description": "Get all features"
+					},
+					"response": []
+				},
+				{
+					"name": "Create features",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/features",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/features"
+							]
+						},
+						"description": "Create a new features"
+					},
+					"response": []
+				},
+				{
+					"name": "Update features",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/features/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/features/update",
+								":id"
+							]
+						},
+						"description": "Update an existing features"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete features",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/features/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/features",
+								":id"
+							]
+						},
+						"description": "Delete a features"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id features",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/features/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/features",
+								":id"
+							]
+						},
+						"description": "Get features ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "featurerolemapping",
+			"item": [
+				{
+					"name": "Get featurerolemapping",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/featurerolemapping",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/featurerolemapping"
+							]
+						},
+						"description": "Get all featurerolemapping"
+					},
+					"response": []
+				},
+				{
+					"name": "Create featurerolemapping",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/featurerolemapping",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/featurerolemapping"
+							]
+						},
+						"description": "Create a new featurerolemapping"
+					},
+					"response": []
+				},
+				{
+					"name": "Update featurerolemapping",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/featurerolemapping/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/featurerolemapping/update",
+								":id"
+							]
+						},
+						"description": "Update an existing featurerolemapping"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete featurerolemapping",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/featurerolemapping/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/featurerolemapping",
+								":id"
+							]
+						},
+						"description": "Delete a featurerolemapping"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id featurerolemapping",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/featurerolemapping/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/featurerolemapping",
+								":id"
+							]
+						},
+						"description": "Get featurerolemapping ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "brands",
+			"item": [
+				{
+					"name": "Get brands",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/brands",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/brands"
+							]
+						},
+						"description": "Get all brands"
+					},
+					"response": []
+				},
+				{
+					"name": "Create brands",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/brands",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/brands"
+							]
+						},
+						"description": "Create a new brands"
+					},
+					"response": []
+				},
+				{
+					"name": "Update brands",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/brands/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/brands/update",
+								":id"
+							]
+						},
+						"description": "Update an existing brands"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete brands",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/brands/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/brands",
+								":id"
+							]
+						},
+						"description": "Delete a brands"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id brands",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/brands/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/brands",
+								":id"
+							]
+						},
+						"description": "Get brands ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "manufacturers",
+			"item": [
+				{
+					"name": "Get manufacturers",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/manufacturers",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/manufacturers"
+							]
+						},
+						"description": "Get all manufacturers"
+					},
+					"response": []
+				},
+				{
+					"name": "Create manufacturers",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/manufacturers",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/manufacturers"
+							]
+						},
+						"description": "Create a new manufacturers"
+					},
+					"response": []
+				},
+				{
+					"name": "Update manufacturers",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/manufacturers/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/manufacturers/update",
+								":id"
+							]
+						},
+						"description": "Update an existing manufacturers"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete manufacturers",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/manufacturers/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/manufacturers",
+								":id"
+							]
+						},
+						"description": "Delete a manufacturers"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id manufacturers",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/manufacturers/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/manufacturers",
+								":id"
+							]
+						},
+						"description": "Get manufacturers ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "productcategories",
+			"item": [
+				{
+					"name": "Get productcategories",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/productcategories",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/productcategories"
+							]
+						},
+						"description": "Get all productcategories"
+					},
+					"response": []
+				},
+				{
+					"name": "Create productcategories",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/productcategories",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/productcategories"
+							]
+						},
+						"description": "Create a new productcategories"
+					},
+					"response": []
+				},
+				{
+					"name": "Update productcategories",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/productcategories/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/productcategories/update",
+								":id"
+							]
+						},
+						"description": "Update an existing productcategories"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete productcategories",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/productcategories/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/productcategories",
+								":id"
+							]
+						},
+						"description": "Delete a productcategories"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id productcategories",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/productcategories/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/productcategories",
+								":id"
+							]
+						},
+						"description": "Get productcategories ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "products",
+			"item": [
+				{
+					"name": "Get products",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/products",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/products"
+							]
+						},
+						"description": "Get all products"
+					},
+					"response": []
+				},
+				{
+					"name": "Create products",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/products",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/products"
+							]
+						},
+						"description": "Create a new products"
+					},
+					"response": []
+				},
+				{
+					"name": "Update products",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/products/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/products/update",
+								":id"
+							]
+						},
+						"description": "Update an existing products"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete products",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/products/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/products",
+								":id"
+							]
+						},
+						"description": "Delete a products"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id products",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/products/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/products",
+								":id"
+							]
+						},
+						"description": "Get products ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "productimages",
+			"item": [
+				{
+					"name": "Get productimages",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/productimages",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/productimages"
+							]
+						},
+						"description": "Get all productimages"
+					},
+					"response": []
+				},
+				{
+					"name": "Create productimages",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/productimages",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/productimages"
+							]
+						},
+						"description": "Create a new productimages"
+					},
+					"response": []
+				},
+				{
+					"name": "Update productimages",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/productimages/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/productimages/update",
+								":id"
+							]
+						},
+						"description": "Update an existing productimages"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete productimages",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/productimages/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/productimages",
+								":id"
+							]
+						},
+						"description": "Delete a productimages"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id productimages",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/productimages/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/productimages",
+								":id"
+							]
+						},
+						"description": "Get productimages ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "manufacturingorders",
+			"item": [
+				{
+					"name": "Get manufacturingorders",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/manufacturingorders",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/manufacturingorders"
+							]
+						},
+						"description": "Get all manufacturingorders"
+					},
+					"response": []
+				},
+				{
+					"name": "Create manufacturingorders",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/manufacturingorders",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/manufacturingorders"
+							]
+						},
+						"description": "Create a new manufacturingorders"
+					},
+					"response": []
+				},
+				{
+					"name": "Update manufacturingorders",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/manufacturingorders/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/manufacturingorders/update",
+								":id"
+							]
+						},
+						"description": "Update an existing manufacturingorders"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete manufacturingorders",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/manufacturingorders/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/manufacturingorders",
+								":id"
+							]
+						},
+						"description": "Delete a manufacturingorders"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id manufacturingorders",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/manufacturingorders/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/manufacturingorders",
+								":id"
+							]
+						},
+						"description": "Get manufacturingorders ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "manufacturingorderitems",
+			"item": [
+				{
+					"name": "Get manufacturingorderitems",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/manufacturingorderitems",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/manufacturingorderitems"
+							]
+						},
+						"description": "Get all manufacturingorderitems"
+					},
+					"response": []
+				},
+				{
+					"name": "Create manufacturingorderitems",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/manufacturingorderitems",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/manufacturingorderitems"
+							]
+						},
+						"description": "Create a new manufacturingorderitems"
+					},
+					"response": []
+				},
+				{
+					"name": "Update manufacturingorderitems",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/manufacturingorderitems/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/manufacturingorderitems/update",
+								":id"
+							]
+						},
+						"description": "Update an existing manufacturingorderitems"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete manufacturingorderitems",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/manufacturingorderitems/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/manufacturingorderitems",
+								":id"
+							]
+						},
+						"description": "Delete a manufacturingorderitems"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id manufacturingorderitems",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/manufacturingorderitems/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/manufacturingorderitems",
+								":id"
+							]
+						},
+						"description": "Get manufacturingorderitems ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "superstockists",
+			"item": [
+				{
+					"name": "Get superstockists",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/superstockists",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/superstockists"
+							]
+						},
+						"description": "Get all superstockists"
+					},
+					"response": []
+				},
+				{
+					"name": "Create superstockists",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/superstockists",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/superstockists"
+							]
+						},
+						"description": "Create a new superstockists"
+					},
+					"response": []
+				},
+				{
+					"name": "Update superstockists",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/superstockists/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/superstockists/update",
+								":id"
+							]
+						},
+						"description": "Update an existing superstockists"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete superstockists",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/superstockists/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/superstockists",
+								":id"
+							]
+						},
+						"description": "Delete a superstockists"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id superstockists",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/superstockists/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/superstockists",
+								":id"
+							]
+						},
+						"description": "Get superstockists ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "dealers",
+			"item": [
+				{
+					"name": "Get dealers",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/dealers",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/dealers"
+							]
+						},
+						"description": "Get all dealers"
+					},
+					"response": []
+				},
+				{
+					"name": "Create dealers",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/dealers",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/dealers"
+							]
+						},
+						"description": "Create a new dealers"
+					},
+					"response": []
+				},
+				{
+					"name": "Update dealers",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/dealers/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/dealers/update",
+								":id"
+							]
+						},
+						"description": "Update an existing dealers"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete dealers",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/dealers/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/dealers",
+								":id"
+							]
+						},
+						"description": "Delete a dealers"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id dealers",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/dealers/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/dealers",
+								":id"
+							]
+						},
+						"description": "Get dealers ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "stock",
+			"item": [
+				{
+					"name": "Get stock",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/stock",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/stock"
+							]
+						},
+						"description": "Get all stock"
+					},
+					"response": []
+				},
+				{
+					"name": "Create stock",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/stock",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/stock"
+							]
+						},
+						"description": "Create a new stock"
+					},
+					"response": []
+				},
+				{
+					"name": "Update stock",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/stock/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/stock/update",
+								":id"
+							]
+						},
+						"description": "Update an existing stock"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete stock",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/stock/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/stock",
+								":id"
+							]
+						},
+						"description": "Delete a stock"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id stock",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/stock/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/stock",
+								":id"
+							]
+						},
+						"description": "Get stock ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "orders",
+			"item": [
+				{
+					"name": "Get orders",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/orders",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/orders"
+							]
+						},
+						"description": "Get all orders"
+					},
+					"response": []
+				},
+				{
+					"name": "Create orders",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/orders",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/orders"
+							]
+						},
+						"description": "Create a new orders"
+					},
+					"response": []
+				},
+				{
+					"name": "Update orders",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/orders/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/orders/update",
+								":id"
+							]
+						},
+						"description": "Update an existing orders"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete orders",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/orders/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/orders",
+								":id"
+							]
+						},
+						"description": "Delete a orders"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id orders",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/orders/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/orders",
+								":id"
+							]
+						},
+						"description": "Get orders ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "orderitems",
+			"item": [
+				{
+					"name": "Get orderitems",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/orderitems",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/orderitems"
+							]
+						},
+						"description": "Get all orderitems"
+					},
+					"response": []
+				},
+				{
+					"name": "Create orderitems",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/orderitems",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/orderitems"
+							]
+						},
+						"description": "Create a new orderitems"
+					},
+					"response": []
+				},
+				{
+					"name": "Update orderitems",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/orderitems/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/orderitems/update",
+								":id"
+							]
+						},
+						"description": "Update an existing orderitems"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete orderitems",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/orderitems/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/orderitems",
+								":id"
+							]
+						},
+						"description": "Delete a orderitems"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id orderitems",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/orderitems/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/orderitems",
+								":id"
+							]
+						},
+						"description": "Get orderitems ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "payments",
+			"item": [
+				{
+					"name": "Get payments",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/payments",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/payments"
+							]
+						},
+						"description": "Get all payments"
+					},
+					"response": []
+				},
+				{
+					"name": "Create payments",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/payments",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/payments"
+							]
+						},
+						"description": "Create a new payments"
+					},
+					"response": []
+				},
+				{
+					"name": "Update payments",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/payments/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/payments/update",
+								":id"
+							]
+						},
+						"description": "Update an existing payments"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete payments",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/payments/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/payments",
+								":id"
+							]
+						},
+						"description": "Delete a payments"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id payments",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/payments/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/payments",
+								":id"
+							]
+						},
+						"description": "Get payments ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "qrcodes",
+			"item": [
+				{
+					"name": "Get qrcodes",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/qrcodes",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/qrcodes"
+							]
+						},
+						"description": "Get all qrcodes"
+					},
+					"response": []
+				},
+				{
+					"name": "Create qrcodes",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/qrcodes",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/qrcodes"
+							]
+						},
+						"description": "Create a new qrcodes"
+					},
+					"response": []
+				},
+				{
+					"name": "Update qrcodes",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/qrcodes/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/qrcodes/update",
+								":id"
+							]
+						},
+						"description": "Update an existing qrcodes"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete qrcodes",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/qrcodes/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/qrcodes",
+								":id"
+							]
+						},
+						"description": "Delete a qrcodes"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id qrcodes",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/qrcodes/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/qrcodes",
+								":id"
+							]
+						},
+						"description": "Get qrcodes ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "wallets",
+			"item": [
+				{
+					"name": "Get wallets",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/wallets",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/wallets"
+							]
+						},
+						"description": "Get all wallets"
+					},
+					"response": []
+				},
+				{
+					"name": "Create wallets",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/wallets",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/wallets"
+							]
+						},
+						"description": "Create a new wallets"
+					},
+					"response": []
+				},
+				{
+					"name": "Update wallets",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/wallets/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/wallets/update",
+								":id"
+							]
+						},
+						"description": "Update an existing wallets"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete wallets",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/wallets/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/wallets",
+								":id"
+							]
+						},
+						"description": "Delete a wallets"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id wallets",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/wallets/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/wallets",
+								":id"
+							]
+						},
+						"description": "Get wallets ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "transactions",
+			"item": [
+				{
+					"name": "Get transactions",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/transactions",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/transactions"
+							]
+						},
+						"description": "Get all transactions"
+					},
+					"response": []
+				},
+				{
+					"name": "Create transactions",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/transactions",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/transactions"
+							]
+						},
+						"description": "Create a new transactions"
+					},
+					"response": []
+				},
+				{
+					"name": "Update transactions",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/transactions/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/transactions/update",
+								":id"
+							]
+						},
+						"description": "Update an existing transactions"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete transactions",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/transactions/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/transactions",
+								":id"
+							]
+						},
+						"description": "Delete a transactions"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id transactions",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/transactions/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/transactions",
+								":id"
+							]
+						},
+						"description": "Get transactions ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "redemptions",
+			"item": [
+				{
+					"name": "Get redemptions",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/redemptions",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/redemptions"
+							]
+						},
+						"description": "Get all redemptions"
+					},
+					"response": []
+				},
+				{
+					"name": "Create redemptions",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/redemptions",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/redemptions"
+							]
+						},
+						"description": "Create a new redemptions"
+					},
+					"response": []
+				},
+				{
+					"name": "Update redemptions",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/redemptions/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/redemptions/update",
+								":id"
+							]
+						},
+						"description": "Update an existing redemptions"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete redemptions",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/redemptions/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/redemptions",
+								":id"
+							]
+						},
+						"description": "Delete a redemptions"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id redemptions",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/redemptions/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/redemptions",
+								":id"
+							]
+						},
+						"description": "Get redemptions ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "frauddetectionrules",
+			"item": [
+				{
+					"name": "Get frauddetectionrules",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/frauddetectionrules",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/frauddetectionrules"
+							]
+						},
+						"description": "Get all frauddetectionrules"
+					},
+					"response": []
+				},
+				{
+					"name": "Create frauddetectionrules",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/frauddetectionrules",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/frauddetectionrules"
+							]
+						},
+						"description": "Create a new frauddetectionrules"
+					},
+					"response": []
+				},
+				{
+					"name": "Update frauddetectionrules",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/frauddetectionrules/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/frauddetectionrules/update",
+								":id"
+							]
+						},
+						"description": "Update an existing frauddetectionrules"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete frauddetectionrules",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/frauddetectionrules/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/frauddetectionrules",
+								":id"
+							]
+						},
+						"description": "Delete a frauddetectionrules"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id frauddetectionrules",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/frauddetectionrules/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/frauddetectionrules",
+								":id"
+							]
+						},
+						"description": "Get frauddetectionrules ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "suspiciousscans",
+			"item": [
+				{
+					"name": "Get suspiciousscans",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/suspiciousscans",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/suspiciousscans"
+							]
+						},
+						"description": "Get all suspiciousscans"
+					},
+					"response": []
+				},
+				{
+					"name": "Create suspiciousscans",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/suspiciousscans",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/suspiciousscans"
+							]
+						},
+						"description": "Create a new suspiciousscans"
+					},
+					"response": []
+				},
+				{
+					"name": "Update suspiciousscans",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/suspiciousscans/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/suspiciousscans/update",
+								":id"
+							]
+						},
+						"description": "Update an existing suspiciousscans"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete suspiciousscans",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/suspiciousscans/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/suspiciousscans",
+								":id"
+							]
+						},
+						"description": "Delete a suspiciousscans"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id suspiciousscans",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/suspiciousscans/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/suspiciousscans",
+								":id"
+							]
+						},
+						"description": "Get suspiciousscans ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "fraudreports",
+			"item": [
+				{
+					"name": "Get fraudreports",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/fraudreports",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/fraudreports"
+							]
+						},
+						"description": "Get all fraudreports"
+					},
+					"response": []
+				},
+				{
+					"name": "Create fraudreports",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/fraudreports",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/fraudreports"
+							]
+						},
+						"description": "Create a new fraudreports"
+					},
+					"response": []
+				},
+				{
+					"name": "Update fraudreports",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/fraudreports/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/fraudreports/update",
+								":id"
+							]
+						},
+						"description": "Update an existing fraudreports"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete fraudreports",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/fraudreports/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/fraudreports",
+								":id"
+							]
+						},
+						"description": "Delete a fraudreports"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id fraudreports",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/fraudreports/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/fraudreports",
+								":id"
+							]
+						},
+						"description": "Get fraudreports ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "activitylogs",
+			"item": [
+				{
+					"name": "Get activitylogs",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/activitylogs",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/activitylogs"
+							]
+						},
+						"description": "Get all activitylogs"
+					},
+					"response": []
+				},
+				{
+					"name": "Create activitylogs",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/activitylogs",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/activitylogs"
+							]
+						},
+						"description": "Create a new activitylogs"
+					},
+					"response": []
+				},
+				{
+					"name": "Update activitylogs",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/activitylogs/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/activitylogs/update",
+								":id"
+							]
+						},
+						"description": "Update an existing activitylogs"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete activitylogs",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/activitylogs/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/activitylogs",
+								":id"
+							]
+						},
+						"description": "Delete a activitylogs"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id activitylogs",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/activitylogs/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/activitylogs",
+								":id"
+							]
+						},
+						"description": "Get activitylogs ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "offerbanners",
+			"item": [
+				{
+					"name": "Get offerbanners",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/offerbanners",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/offerbanners"
+							]
+						},
+						"description": "Get all offerbanners"
+					},
+					"response": []
+				},
+				{
+					"name": "Create offerbanners",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/offerbanners",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/offerbanners"
+							]
+						},
+						"description": "Create a new offerbanners"
+					},
+					"response": []
+				},
+				{
+					"name": "Update offerbanners",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/offerbanners/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/offerbanners/update",
+								":id"
+							]
+						},
+						"description": "Update an existing offerbanners"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete offerbanners",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/offerbanners/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/offerbanners",
+								":id"
+							]
+						},
+						"description": "Delete a offerbanners"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id offerbanners",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/offerbanners/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/offerbanners",
+								":id"
+							]
+						},
+						"description": "Get offerbanners ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "offerbannerdealers",
+			"item": [
+				{
+					"name": "Get offerbannerdealers",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/offerbannerdealers",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/offerbannerdealers"
+							]
+						},
+						"description": "Get all offerbannerdealers"
+					},
+					"response": []
+				},
+				{
+					"name": "Create offerbannerdealers",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/offerbannerdealers",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/offerbannerdealers"
+							]
+						},
+						"description": "Create a new offerbannerdealers"
+					},
+					"response": []
+				},
+				{
+					"name": "Update offerbannerdealers",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/offerbannerdealers/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/offerbannerdealers/update",
+								":id"
+							]
+						},
+						"description": "Update an existing offerbannerdealers"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete offerbannerdealers",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/offerbannerdealers/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/offerbannerdealers",
+								":id"
+							]
+						},
+						"description": "Delete a offerbannerdealers"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id offerbannerdealers",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/offerbannerdealers/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/offerbannerdealers",
+								":id"
+							]
+						},
+						"description": "Get offerbannerdealers ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "offerbannerproducts",
+			"item": [
+				{
+					"name": "Get offerbannerproducts",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/offerbannerproducts",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/offerbannerproducts"
+							]
+						},
+						"description": "Get all offerbannerproducts"
+					},
+					"response": []
+				},
+				{
+					"name": "Create offerbannerproducts",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/offerbannerproducts",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/offerbannerproducts"
+							]
+						},
+						"description": "Create a new offerbannerproducts"
+					},
+					"response": []
+				},
+				{
+					"name": "Update offerbannerproducts",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/offerbannerproducts/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/offerbannerproducts/update",
+								":id"
+							]
+						},
+						"description": "Update an existing offerbannerproducts"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete offerbannerproducts",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/offerbannerproducts/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/offerbannerproducts",
+								":id"
+							]
+						},
+						"description": "Delete a offerbannerproducts"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id offerbannerproducts",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/offerbannerproducts/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/offerbannerproducts",
+								":id"
+							]
+						},
+						"description": "Get offerbannerproducts ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "unionleaders",
+			"item": [
+				{
+					"name": "Get unionleaders",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/unionleaders",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/unionleaders"
+							]
+						},
+						"description": "Get all unionleaders"
+					},
+					"response": []
+				},
+				{
+					"name": "Create unionleaders",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/unionleaders",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/unionleaders"
+							]
+						},
+						"description": "Create a new unionleaders"
+					},
+					"response": []
+				},
+				{
+					"name": "Update unionleaders",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/unionleaders/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/unionleaders/update",
+								":id"
+							]
+						},
+						"description": "Update an existing unionleaders"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete unionleaders",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/unionleaders/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/unionleaders",
+								":id"
+							]
+						},
+						"description": "Delete a unionleaders"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id unionleaders",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/unionleaders/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/unionleaders",
+								":id"
+							]
+						},
+						"description": "Get unionleaders ID"
+					},
+					"response": []
+				}
+			]
+		},
+    {
+			"name": "plumberunionmapping",
+			"item": [
+				{
+					"name": "Get plumberunionmapping",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/plumberunionmapping",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/plumberunionmapping"
+							]
+						},
+						"description": "Get all plumberunionmapping"
+					},
+					"response": []
+				},
+				{
+					"name": "Create plumberunionmapping",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tenantName\": \"TenantName\",\n    \"tenantDescription\": \"TenantDescription\"\n}"
+						},
+						"url": {
+							"raw": "localhost:8900/api/plumberunionmapping",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/plumberunionmapping"
+							]
+						},
+						"description": "Create a new plumberunionmapping"
+					},
+					"response": []
+				},
+				{
+					"name": "Update plumberunionmapping",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/plumberunionmapping/update/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/plumberunionmapping/update",
+								":id"
+							]
+						},
+						"description": "Update an existing plumberunionmapping"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete plumberunionmapping",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/api/plumberunionmapping/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/plumberunionmapping",
+								":id"
+							]
+						},
+						"description": "Delete a plumberunionmapping"
+					},
+					"response": []
+				},
+                {
+					"name": "Get by id plumberunionmapping",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8900/plumberunionmapping/:id",
+							"protocol": "http",
+							"host": [
+								"localhost:8900"
+							],
+							"path": [
+								"/api/plumberunionmapping",
+								":id"
+							]
+						},
+						"description": "Get plumberunionmapping ID"
+					},
+					"response": []
+				}
+			]
+		}
+    ]
+}

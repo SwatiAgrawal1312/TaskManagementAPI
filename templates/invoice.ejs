@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        table,
+        th,
+        td {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+
+        th,
+        td {
+            padding: 5px;
+            text-align: left;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>INVOICE</h2>
+
+    <table style="width:50%">
+        <tr>
+            <td>Invoice Number</td>
+            <td>
+                <%= orderId %>
+            </td>
+        </tr>
+        <tr>
+            <td>Invoice Date</td>
+            <td>
+                <%= deliveryDate %>
+            </td>
+        </tr>
+    </table>
+
+    <h3>Billing Information</h3>
+    <p><strong>Company</strong><br>
+        <%= companyName %>
+    </p>
+
+    <h3>Shipping Information</h3>
+    <p><strong>Name</strong><br>
+        <%= fullName %>
+    </p>
+    <p><strong>Address</strong><br>
+        <%= address %>
+    </p>
+    <table>
+        <% if(productsList.length> 0) {%>
+            <h3>Products</h3>
+            <tr>
+                <th>Description</th>
+                <th>Quantity</th>
+                <th>Unit Price</th>
+            </tr>
+        <% productsList.forEach(el=>{ %>
+            <tr>
+                <td><%= el.name.split("_").join(" ") %></td>
+                <% if(el.qty > 0 ) { %>
+                    <td><%= el.qty %></td>
+                <% } %>
+                <td><%= el.total%></td>
+            </tr>
+        <% }); %>
+        
+            
+        </table>
+    <% } %>
+
+
+            <p><strong>Total</strong><br> <%= amount %></p>
+
+            <h3>Additional Notes</h3>
+            <p>Nulla tempus. Vivamus in felis eu sapien cursus vestibulum. Proin eu mi.</p>
+
+</body>
+
+</html>
